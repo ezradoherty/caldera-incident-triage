@@ -1,6 +1,6 @@
 # Caldera incident triage
 
-University coursework in a controlled lab environment. I investigated a simulated intrusion (MITRE Caldera) through SIEM log review of Windows event and Sysmon logs, and built a Kibana incident dashboard to support triage.
+University coursework in a controlled lab environment. I investigated a simulated intrusion (MITRE Caldera) through SIEM log review of Windows event and Sysmon logs, used targeted filtering to identify the affected hosts, and built a Kibana incident dashboard to support triage.
 
 ## What the investigation showed
 
