@@ -10,9 +10,13 @@ University coursework in a controlled lab environment. I investigated a simulate
 
 ## Incident dashboard
 
-![Kibana dashboard panels with host, command and event counts and activity over time](triage-dashboard-panels.png)
+![Kibana incident dashboard with a summary, host, command and event counts and activity over time](incident-dashboard-full.png)
 
 Host names are replaced with HOST-A and HOST-B.
+
+![Dashboard table of DNS lookup events by time on HOST-A and HOST-B](timeline-two-hosts.png)
+
+DNS lookup panel: nslookup activity over time on the two affected hosts.
 
 ## Skills
 
