@@ -1,8 +1,8 @@
 # Caldera incident triage
 
-University coursework in a controlled lab environment. I triaged a simulated intrusion (MITRE Caldera) using Windows event and Sysmon logs, and built an incident dashboard in Kibana.
+University coursework in a controlled lab environment. I investigated a simulated intrusion (MITRE Caldera) through SIEM log review of Windows event and Sysmon logs, and built a Kibana incident dashboard to support triage.
 
-## What I found
+## What the investigation showed
 
 - Implant activity on two lab hosts, shown here as HOST-A and HOST-B, on September 28, 2026.
 - Activity started on HOST-A at 14:57 and on HOST-B at 15:27.
@@ -13,3 +13,7 @@ University coursework in a controlled lab environment. I triaged a simulated int
 ![Kibana dashboard panels with host, command and event counts and activity over time](triage-dashboard-panels.png)
 
 Host names are replaced with HOST-A and HOST-B.
+
+## Skills
+
+Elastic Stack (Kibana), SIEM log analysis, Windows event and Sysmon logs, incident triage, dashboarding
