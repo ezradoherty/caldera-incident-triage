@@ -12,4 +12,4 @@ University coursework in a controlled lab environment. I triaged a simulated int
 
 ![Kibana dashboard panels with host, command and event counts and activity over time](triage-dashboard-panels.png)
 
-Host names are replaced and sensitive values are blacked out.
+Host names are replaced with HOST-A and HOST-B.
